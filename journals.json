@@ -1,0 +1,20 @@
+[
+  {
+    "portalPath": "revistaclio",
+    "name": "CLIO: Revista de Pesquisa Histórica",
+    "issns": ["2525-5649"],
+    "knowledgeArea": "History",
+    "portalStatus": "not_marked",
+    "inStudy": true,
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "portalPath": "revistageografia",
+    "name": "Revista de Geografia",
+    "issns": ["2238-6211", "0104-5490"],
+    "knowledgeArea": "Geography",
+    "portalStatus": "not_marked",
+    "inStudy": true,
+    "checkedOn": "2026-12-24"
+  }
+]

@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<crossref_result xmlns="http://www.crossref.org/qrschema/3.0" version="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.crossref.org/qrschema/3.0 http://www.crossref.org/schemas/crossref_query_output3.0.xsd">
+  <query_result>
+    <head>
+      <doi_batch_id>none</doi_batch_id>
+    </head>
+    <body>
+      <query status="resolved">
+        <doi type="journal_article">10.51359/2525-5649.2026.267410</doi>
+        <crm-item name="publisher-name" type="string">Universidade Federal de Pernambuco</crm-item>
+        <crm-item name="prefix-name" type="string">Universidade Federal de Pernambuco</crm-item>
+        <crm-item name="member-id" type="number">28677</crm-item>
+        <crm-item name="citation-id" type="number">206164562</crm-item>
+        <crm-item name="journal-id" type="number">302227</crm-item>
+        <crm-item name="deposit-timestamp" type="number">20261214165035000</crm-item>
+        <crm-item name="owner-prefix" type="string">10.51359</crm-item>
+        <crm-item name="last-update" type="date">2026-12-14T19:51:13Z</crm-item>
+        <crm-item name="created" type="date">2026-12-14T19:51:03Z</crm-item>
+        <crm-item name="citedby-count" type="number">0</crm-item>
+        <doi_record>
+          <crossref xmlns="http://www.crossref.org/xschema/1.1" xsi:schemaLocation="http://www.crossref.org/xschema/1.1 http://doi.crossref.org/schemas/unixref1.1.xsd">
+            <journal>
+              <journal_metadata>
+                <full_title>CLIO: Revista de Pesquisa Histórica</full_title>
+                <abbrev_title>CLIO</abbrev_title>
+                <issn media_type="electronic">2525-5649</issn>
+              </journal_metadata>
+              <journal_issue>
+                <publication_date media_type="online">
+                  <month>11</month>
+                  <day>24</day>
+                  <year>2026</year>
+                </publication_date>
+                <journal_volume>
+                  <volume>44</volume>
+                </journal_volume>
+              </journal_issue>
+              <journal_article xmlns:jats="http://www.ncbi.nlm.nih.gov/JATS1" xmlns:ai="http://www.crossref.org/AccessIndicators.xsd" publication_type="full_text" metadata_distribution_opts="any" language="pt">
+                <titles>
+                  <title>Costurando memórias, bordando resistências: arpilleras e a História Pública das resistências femininas no paralelo Chile-Brasil</title>
+                </titles>
+                <titles>
+                  <title>Stitching memories, embroidering resistances: arpilleras and the Public History of feminist resistances in the Chile–Brazil parallel</title>
+                </titles>
+                <titles>
+                  <title>Cosiendo memorias, bordando resistencias: arpilleras y la Historia Pública de las resistencias femeninas en el paralelo Chile-Brasil</title>
+                </titles>
+                <contributors>
+                  <person_name contributor_role="author" sequence="first" language="pt">
+                    <given_name>Alcione Aparecida da</given_name>
+                    <surname>Silva</surname>
+                    <ORCID>https://orcid.org/0000-0002-8664-5189</ORCID>
+                  </person_name>
+                  <person_name contributor_role="author" sequence="additional" language="pt">
+                    <given_name>Marcos Cesar Danhoni</given_name>
+                    <surname>Neves</surname>
+                    <ORCID>https://orcid.org/0000-0002-3724-5373</ORCID>
+                  </person_name>
+                </contributors>
+                <jats:abstract xml:lang="pt">
+                  <jats:p>Este artigo analisa as arpilleras chilenas como prática têxtil coletiva de resistência feminina durante a ditadura de Pinochet (1973–1990), examinando suas dimensões históricas e políticas e seu impacto transnacional. Com abordagem qualitativa, de caráter bibliográfico, documental e iconográfico, fundamentada na História Pública, o estudo investiga em que medida esse bordado constitui um modo alternativo de produção histórica, capaz de articular memória, resistência e empoderamento feminino para além das narrativas oficiais. A análise demonstra que as arpilleras funcionaram como denúncia política, instrumento de luto e veículo de comunicação, sendo posteriormente ressignificadas em outros contextos de violação de direitos, como o Movimento dos Atingidos por Barragens (MAB) no Brasil. Conclui-se que essas produções operam como documentos históricos insurgentes, revelando como saberes femininos marginalizados podem democratizar o acesso à memória, ampliar os modos de fazer história e empoderar mulheres em situação de vulnerabilidade.</jats:p>
+                </jats:abstract>
+                <jats:abstract xml:lang="en">
+                  <jats:p>This article analyzes Chilean arpilleras as a collective textile practice of women’s resistance during the Pinochet dictatorship (1973–1990), examining their historical and political dimensions and transnational impact. Using a qualitative, bibliographic, documentary and iconographic approach grounded in Public History, the study investigates to what extent this embroidery constitutes an alternative mode of historical production, capable of articulating memory, resistance and women’s empowerment beyond official narratives. The analysis shows that arpilleras served as political denunciation, an instrument of mourning and a means of communication, and were later given new meanings in other contexts of rights violations, such as the Movement of People Affected by Dams (MAB) in Brazil. It concludes that these works operate as insurgent historical documents, revealing how marginalized women’s knowledge can democratize access to memory, broaden ways of making history and empower women in vulnerable situations.</jats:p>
+                </jats:abstract>
+                <jats:abstract xml:lang="es">
+                  <jats:p>Este artículo analiza las arpilleras chilenas como práctica textil colectiva de resistencia femenina durante la dictadura de Pinochet (1973–1990), examinando sus dimensiones históricas y políticas y su impacto transnacional. Con un enfoque cualitativo, de carácter bibliográfico, documental e iconográfico, fundamentado en la Historia Pública, el estudio investiga en qué medida este bordado constituye un modo alternativo de producción histórica, capaz de articular memoria, resistencia y empoderamiento femenino más allá de las narrativas oficiales. El análisis demuestra que las arpilleras funcionaron como denuncia política, instrumento de duelo y vehículo de comunicación, siendo posteriormente resignificadas en otros contextos de violación de derechos, como el Movimiento de Afectados por Represas (MAB) en Brasil. Se concluye que estas producciones operan como documentos históricos insurgentes, revelando cómo saberes femeninos marginados pueden democratizar el acceso a la memoria, ampliar las formas de hacer historia y empoderar a mujeres en situación de vulnerabilidad.</jats:p>
+                </jats:abstract>
+                <publication_date media_type="online">
+                  <month>12</month>
+                  <day>14</day>
+                  <year>2026</year>
+                </publication_date>
+                <ai:program name="AccessIndicators">
+                  <ai:license_ref>https://creativecommons.org/licenses/by-nc/4.0</ai:license_ref>
+                </ai:program>
+                <doi_data>
+                  <doi>10.51359/2525-5649.2026.267410</doi>
+                  <resource>https://periodicos.ufpe.br/revistas/revistaclio/article/view/267410</resource>
+                  <collection property="crawler-based">
+                    <item crawler="iParadigms">
+                      <resource>https://periodicos.ufpe.br/revistas/revistaclio/article/download/267410/53725</resource>
+                    </item>
+                  </collection>
+                  <collection property="text-mining">
+                    <item>
+                      <resource mime_type="application/pdf">https://periodicos.ufpe.br/revistas/revistaclio/article/download/267410/53725</resource>
+                    </item>
+                  </collection>
+                </doi_data>
+                <citation_list>
+                  <citation key="966539">
+                    <unstructured_citation>Aline Alessandra Zimmer da Paz Pereira, “Arpilleras chilenas e brasileiras: práticas poéticas, práticas de luta”, Dissertação (Mestrado em Artes Visuais), Universidade Federal do Rio Grande do Sul, Porto Alegre, 2023, https://lume.ufrgs.br/handle/10183/268155.</unstructured_citation>
+                  </citation>
+                  <citation key="966540">
+                    <doi provider="crossref">10.7440/histcrit68.2018.02</doi>
+                    <unstructured_citation>Ana Maria Mauad, “Usos do passado e história pública no Brasil: a trajetória do Laboratório de História Oral e Imagem da Universidade Federal Fluminense (1982-2017)”, Historia Crítica, n. 68 (2018), pp. 27-45, https://doi.org/10.7440/histcrit68.2018.02.</unstructured_citation>
+                  </citation>
+                  <citation key="966541">
+                    <doi provider="crossref">10.1080/14759756.2021.1962697</doi>
+                    <unstructured_citation>Armida de La Garza, Claudia Hernández-Espinosa e Rosana Rosar, “Embroidery as Activist Translation in Latin America”, Cloth and Culture, v. 20, n. 2 (2022), pp. 168-181, https://doi.org/10.1080/14759756.2021.1962697.</unstructured_citation>
+                  </citation>
+                  <citation key="966542">
+                    <unstructured_citation>Augusto Azevedo, “Empoderamento: o que significa esse termo?”, Politize!, 18 jul. 2019, https://www.politize.com.br/empoderamento-o-que-significa-esse-termo/.</unstructured_citation>
+                  </citation>
+                  <citation key="966543">
+                    <unstructured_citation>Beatriz Rodrigues Fernandes, Gema Galgani Silveira Leite Esmeraldo e Marina Calixto Alves, “Arpilleras: socializando as artes-políticas que retratam denúncias das mulheres atingidas por barragens em territórios nordestinos”, O Público e o Privado, Fortaleza, v. 18, n. 35 (2020), pp. 131-158.</unstructured_citation>
+                  </citation>
+                  <citation key="966544">
+                    <unstructured_citation>Carlos B. Vainer, “O conceito de ‘atingido’ por barragens: direitos humanos e cidadania”, in Franklin Daniel Rothman (org.), Vidas alagadas: conflitos socioambientais, licenciamento e barragens, Viçosa: Ed. UFV, 2008, pp. 39–63.</unstructured_citation>
+                  </citation>
+                  <citation key="966545">
+                    <doi provider="crossref">10.1386/cc_00073_1</doi>
+                    <unstructured_citation>Carolin Ermer, “Craftivism: An investigation of female critical crafting circles”, Clothing Cultures, v. 10, n. especial “Creativity, Craft, Gender and Fashion” (2023), pp. 131-148, https://doi.org/10.1386/cc_00073_1.</unstructured_citation>
+                  </citation>
+                  <citation key="966546">
+                    <unstructured_citation>Caroline Silveira Bauer, “Qual o papel da história pública frente ao revisionismo histórico?”, in Ana Maria Mauad, Ricardo Santhiago e Viviane Trindade Borges (orgs.), Que história pública queremos?, São Paulo: Letra e Voz, 2018, pp. 195–203.</unstructured_citation>
+                  </citation>
+                  <citation key="966547">
+                    <unstructured_citation>Coletivo Nacional de Comunicação do MAB, “MAB lança acervo virtual das Arpilleras”, Movimento dos Atingidos por Barragens, 30 out. 2021, https://mab.org.br/2021/10/30/mab-lanca-acervo-virtual-arpilleras/.</unstructured_citation>
+                  </citation>
+                  <citation key="966548">
+                    <unstructured_citation>Eduardo Galeano, Memorial del fuego 3: El siglo del viento, Porto Alegre: L&amp;PM, 1997.</unstructured_citation>
+                  </citation>
+                  <citation key="966549">
+                    <unstructured_citation>Elaine Patrícia Cruz, “Mulheres mostram trabalhos que denunciam violações de direitos humanos”, Agência Brasil, São Paulo, 18 abr. 2025, https://agenciabrasil.ebc.com.br/cultura/noticia/2025-04/mulheres-mostram-trabalhos-que-denunciam-violacoes-de-direitos-humanos.</unstructured_citation>
+                  </citation>
+                  <citation key="966550">
+                    <unstructured_citation>Elizabeth Jelin, Los trabajos de la memoria, Madrid/Buenos Aires: Siglo XXI de España Editores, 2002.</unstructured_citation>
+                  </citation>
+                  <citation key="966551">
+                    <unstructured_citation>Fernanda Oliveira Portes, “Mulheres atingidas por barragens: expressando resistência através das arpilleras”, Monografia (Graduação em História), Universidade Federal da Fronteira Sul, Veranópolis, 2017, https://rd.uffs.edu.br/handle/prefix/2038.</unstructured_citation>
+                  </citation>
+                  <citation key="966552">
+                    <unstructured_citation>François Bédarida, “Definición, método y práctica de la Historia del Tiempo Presente”, Cuadernos de Historia Contemporánea, Madrid, n. 20 (1998), pp. 19–27.</unstructured_citation>
+                  </citation>
+                  <citation key="966553">
+                    <unstructured_citation>Guilherme Weimann, “Bordar, ato transgressor?”, Outras Palavras, 18 set. 2013, https://outraspalavras.net/sem-categoria/bordar-ato-transgressor/.</unstructured_citation>
+                  </citation>
+                  <citation key="966554">
+                    <unstructured_citation>Jeanne Marie Gagnebin, “Prefácio – Walter Benjamin ou a história aberta”, in Obras escolhidas I: magia e técnica, arte e política, São Paulo: Brasiliense, 2010, pp. 10–11.</unstructured_citation>
+                  </citation>
+                  <citation key="966555">
+                    <unstructured_citation>Julieta Kirkwood, Ser política en Chile: las feministas y los partidos, Santiago: FLACSO, 1982.</unstructured_citation>
+                  </citation>
+                  <citation key="966556">
+                    <unstructured_citation>Juniele Rabêlo de Almeida e Everardo Paiva de Andrade, História oral e educação, São Paulo: Letra e Voz, 2019.</unstructured_citation>
+                  </citation>
+                  <citation key="966557">
+                    <unstructured_citation>Juniele Rabêlo de Almeida e Marta Gouveia de Oliveira Rovai, Introdução à história pública, São Paulo: Letra e Voz, 2011.</unstructured_citation>
+                  </citation>
+                  <citation key="966558">
+                    <unstructured_citation>Juniele Rabêlo de Almeida e Marta Gouveia de Oliveira Rovai, “História Pública: entre as ‘políticas públicas’ e os ‘públicos da história’”, XXVII Simpósio Nacional de História: conhecimento histórico e diálogo social, Natal: ANPUH, 2013.</unstructured_citation>
+                  </citation>
+                  <citation key="966559">
+                    <doi provider="crossref">10.5965/2175180316432024e0111</doi>
+                    <unstructured_citation>Juniele Rabêlo de Almeida, “História pública e pesquisa participativa no tempo presente: corpo e oralidade em um laboratório engajado”, Tempo e Argumento, v. 16, n. 43 (2024), pp. 1-21, https://doi.org/10.5965/2175180316432024e0111.</unstructured_citation>
+                  </citation>
+                  <citation key="966560">
+                    <doi provider="crossref">10.5040/9781350283619</doi>
+                    <unstructured_citation>Katja May, Needlework, Affect and Social Transformation: The Everyday Textures of Feminist Activism, Londres: Bloomsbury Publishing, 2023.</unstructured_citation>
+                  </citation>
+                  <citation key="966561">
+                    <doi provider="crossref">10.5965/2175180310232018080</doi>
+                    <unstructured_citation>Marieta de Moraes Ferreira, “Notas iniciais sobre a história do tempo presente e a historiografia no Brasil”, Tempo e Argumento, v. 10, n. 23 (2018), pp. 80–108, https://doi.org/10.5965/2175180310232018080.</unstructured_citation>
+                  </citation>
+                  <citation key="966562">
+                    <doi provider="crossref">10.5216/hr.v23i3.51464</doi>
+                    <unstructured_citation>Marina H. Ertzogue, “Quando o bordado e a memória se entrelaçam: imagem e oralidade em arpilleras amazônicas”, História Revista, Goiânia, v. 23, n. 3 (2018), pp. 106-120, https://doi.org/10.5216/hr.v23i3.51464.</unstructured_citation>
+                  </citation>
+                  <citation key="966563">
+                    <doi provider="crossref">10.20873/uft.2447-4266.2017v3n2p41</doi>
+                    <unstructured_citation>Marta G. de O. Rovai, “História pública: a comunicação e a educação histórica”, Revista Observatório, v. 3, n. 2 (2017), pp. 41–65, https://doi.org/10.20873/uft.2447-4266.2017v3n2p41.</unstructured_citation>
+                  </citation>
+                  <citation key="966564">
+                    <doi provider="crossref">10.5965/2175180305102013108</doi>
+                    <unstructured_citation>Marta G. de O. Rovai, “O direito à memória: a história oral de mulheres que lutaram contra a ditadura militar (1964–84)”, Revista Tempo e Argumento, v. 5, n. 10 (2013), pp. 108–132, https://doi.org/10.5965/2175180305102013108.</unstructured_citation>
+                  </citation>
+                  <citation key="966565">
+                    <unstructured_citation>MASP, “Mulheres Atingidas por Barragens: bordando direitos”, Masp Exposição, São Paulo, https://masp.org.br/exposicoes/mulheres-atingidas-por-barragens-bordando-direitos.</unstructured_citation>
+                  </citation>
+                  <citation key="966566">
+                    <unstructured_citation>Miriam Hermeto, “Podem os palcos ser lugares de história pública?”, in Ana Maria Mauad, Ricardo Santhiago e Viviane Trindade Borges (orgs.), Que história pública queremos?, São Paulo: Letra e Voz, 2018, pp. 153–168.</unstructured_citation>
+                  </citation>
+                  <citation key="966567">
+                    <doi provider="crossref">10.14295/rbhcs.v12i23.11179</doi>
+                    <unstructured_citation>Monise V. Busquets, “Bordando a luta: o coletivo de mulheres do movimento dos atingidos por barragens e as oficinas de arpilleras como estratégia de mobilização social”, Revista Brasileira de História &amp; Ciências Sociais, Rio Grande, v. 12, n. 23 (2020), pp. 153-176, https://doi.org/10.14295/rbhcs.v12i23.11179.</unstructured_citation>
+                  </citation>
+                  <citation key="966568">
+                    <unstructured_citation>Movimento dos Atingidos por Barragens (MAB), Águas para vida, não para morte! (Manual do Atingido), caderno “Uma história de organização e luta”, 2005, https://escoladeativismo.org.br/wp-content/uploads/2025/07/Manual-do-Atingido.-MAB-2005.pdf.</unstructured_citation>
+                  </citation>
+                  <citation key="966569">
+                    <unstructured_citation>Movimento dos Atingidos por Barragens (MAB), Mulheres atingidas por barragens em luta por direitos e pela construção do projeto energético popular, São Paulo: MAB, 2015.</unstructured_citation>
+                  </citation>
+                  <citation key="966570">
+                    <unstructured_citation>Peter Winn, Weavers of Revolution: The Yarur Workers and Chile’s Road to Socialism, New York: Oxford University Press, 1986.</unstructured_citation>
+                  </citation>
+                  <citation key="966571">
+                    <unstructured_citation>Pinacoteca do Estado de São Paulo, Arpilleras da resistência política chilena, São Paulo: Pinacoteca do Estado, 2011, https://cain.ulster.ac.uk/conflicttextiles/mediafiles/178_2011-07-30_Sao-Paulo_catalogue.pdf.</unstructured_citation>
+                  </citation>
+                  <citation key="966572">
+                    <unstructured_citation>Ralyanara Freire, “Bordando transgressões, arpillera e a luta de mulheres contra Belo Monte”, I Congresso Epistemologias do Sul, Foz do Iguaçu: UNILA, 2016, pp. 68-74.</unstructured_citation>
+                  </citation>
+                  <citation key="966573">
+                    <unstructured_citation>Ricardo Santhiago, “Duas palavras, muitos significados: alguns comentários sobre a história pública no Brasil”, in Ana Maria Mauad, Juliane Rabêlo de Almeida e Ricardo Santhiago (orgs.), História pública no Brasil: sentidos e itinerários, São Paulo: Letra e Voz, 2016, pp. 23-35.</unstructured_citation>
+                  </citation>
+                  <citation key="966574">
+                    <unstructured_citation>Ricardo Santhiago, “Pode-se falar de uma história pública brasileira?”, in Ana Maria Mauad, Ricardo Santhiago e Viviane Trindade Borges (orgs.), Que história pública queremos?, São Paulo: Letra e Voz, 2018, pp. 323-330.</unstructured_citation>
+                  </citation>
+                  <citation key="966575">
+                    <unstructured_citation>Roberta Bacic, Arpilleras da resistência política chilena, Brasília: Biblioteca Nacional, 2012.</unstructured_citation>
+                  </citation>
+                  <citation key="966576">
+                    <doi provider="crossref">10.1215/9780822386292</doi>
+                    <unstructured_citation>Steve J. Stern, Remembering Pinochet’s Chile: On the Eve of London 1998. Book One of the Trilogy: The Memory Box of Pinochet’s Chile, Durham/Londres: Duke University Press, 2004.</unstructured_citation>
+                  </citation>
+                  <citation key="966577">
+                    <doi provider="crossref">10.5204/mcj.2994</doi>
+                    <unstructured_citation>Ümit Kennedy, “Stitchers of Instagram: Cyberfeminism, Craftivism, Therapy, and Community through Embroidery”, M/C Journal, v. 26, n. 6 (2023), https://doi.org/10.5204/mcj.2994.</unstructured_citation>
+                  </citation>
+                </citation_list>
+              </journal_article>
+            </journal>
+          </crossref>
+        </doi_record>
+      </query>
+    </body>
+  </query_result>
+</crossref_result>
