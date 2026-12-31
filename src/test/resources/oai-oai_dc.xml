@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="https://periodicos.ufpe.br/revistas/lib/pkp/xml/oai2.xsl" ?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/
+		http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+	<responseDate>2026-12-31T13:47:31Z</responseDate>
+	<request verb="ListRecords" metadataPrefix="oai_dc">https://periodicos.ufpe.br/revistas/revistaclio/oai</request>
+	<ListRecords>
+		<record>
+			<header>
+				<identifier>oai:oai.periodicos.ufpe.br:article/267410</identifier>
+				<datestamp>2026-12-14T19:49:35Z</datestamp>
+				<setSpec>revistaclio:DOS</setSpec>
+			</header>
+			<metadata>
+<oai_dc:dc
+	xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/
+	http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+	<dc:title xml:lang="en-US">Stitching memories, embroidering resistances: arpilleras and the Public History of feminist resistances in the Chile–Brazil parallel</dc:title>
+	<dc:title xml:lang="es-ES">Cosiendo memorias, bordando resistencias: arpilleras y la Historia Pública de las resistencias femeninas en el paralelo Chile-Brasil</dc:title>
+	<dc:title xml:lang="pt-BR">Costurando memórias, bordando resistências: arpilleras e a História Pública das resistências femininas no paralelo Chile-Brasil</dc:title>
+	<dc:creator>Silva, Alcione Aparecida da</dc:creator>
+	<dc:creator>Neves, Marcos Cesar Danhoni</dc:creator>
+	<dc:subject xml:lang="pt-BR">arpilleras</dc:subject>
+	<dc:subject xml:lang="pt-BR">história pública</dc:subject>
+	<dc:subject xml:lang="pt-BR">narrativas femininas</dc:subject>
+	<dc:subject xml:lang="pt-BR">memória e resistência</dc:subject>
+	<dc:subject xml:lang="es-ES">arpilleras</dc:subject>
+	<dc:subject xml:lang="es-ES">historia pública</dc:subject>
+	<dc:subject xml:lang="es-ES">narrativas femeninas</dc:subject>
+	<dc:subject xml:lang="es-ES">memoria y resistencia</dc:subject>
+	<dc:subject xml:lang="en-US">arpilleras</dc:subject>
+	<dc:subject xml:lang="en-US">public history</dc:subject>
+	<dc:subject xml:lang="en-US">feminine narratives</dc:subject>
+	<dc:subject xml:lang="en-US">memory and resistance</dc:subject>
+	<dc:description xml:lang="en-US">This article analyzes Chilean arpilleras as a collective textile practice of women’s resistance during the Pinochet dictatorship (1973–1990), examining their historical and political dimensions and transnational impact. Using a qualitative, bibliographic, documentary and iconographic approach grounded in Public History, the study investigates to what extent this embroidery constitutes an alternative mode of historical production, capable of articulating memory, resistance and women’s empowerment beyond official narratives. The analysis shows that arpilleras served as political denunciation, an instrument of mourning and a means of communication, and were later given new meanings in other contexts of rights violations, such as the Movement of People Affected by Dams (MAB) in Brazil. It concludes that these works operate as insurgent historical documents, revealing how marginalized women’s knowledge can democratize access to memory, broaden ways of making history and empower women in vulnerable situations.</dc:description>
+	<dc:description xml:lang="es-ES">Este artículo analiza las arpilleras chilenas como práctica textil colectiva de resistencia femenina durante la dictadura de Pinochet (1973–1990), examinando sus dimensiones históricas y políticas y su impacto transnacional. Con un enfoque cualitativo, de carácter bibliográfico, documental e iconográfico, fundamentado en la Historia Pública, el estudio investiga en qué medida este bordado constituye un modo alternativo de producción histórica, capaz de articular memoria, resistencia y empoderamiento femenino más allá de las narrativas oficiales. El análisis demuestra que las arpilleras funcionaron como denuncia política, instrumento de duelo y vehículo de comunicación, siendo posteriormente resignificadas en otros contextos de violación de derechos, como el Movimiento de Afectados por Represas (MAB) en Brasil. Se concluye que estas producciones operan como documentos históricos insurgentes, revelando cómo saberes femeninos marginados pueden democratizar el acceso a la memoria, ampliar las formas de hacer historia y empoderar a mujeres en situación de vulnerabilidad.</dc:description>
+	<dc:description xml:lang="pt-BR">Este artigo analisa as arpilleras chilenas como prática têxtil coletiva de resistência feminina durante a ditadura de Pinochet (1973–1990), examinando suas dimensões históricas e políticas e seu impacto transnacional. Com abordagem qualitativa, de caráter bibliográfico, documental e iconográfico, fundamentada na História Pública, o estudo investiga em que medida esse bordado constitui um modo alternativo de produção histórica, capaz de articular memória, resistência e empoderamento feminino para além das narrativas oficiais. A análise demonstra que as arpilleras funcionaram como denúncia política, instrumento de luto e veículo de comunicação, sendo posteriormente ressignificadas em outros contextos de violação de direitos, como o Movimento dos Atingidos por Barragens (MAB) no Brasil. Conclui-se que essas produções operam como documentos históricos insurgentes, revelando como saberes femininos marginalizados podem democratizar o acesso à memória, ampliar os modos de fazer história e empoderar mulheres em situação de vulnerabilidade.</dc:description>
+	<dc:publisher xml:lang="pt-BR">Universidade Federal de Pernambuco</dc:publisher>
+	<dc:date>2026-12-14</dc:date>
+	<dc:type>info:eu-repo/semantics/article</dc:type>
+	<dc:type>info:eu-repo/semantics/publishedVersion</dc:type>
+	<dc:format>application/pdf</dc:format>
+	<dc:identifier>https://periodicos.ufpe.br/revistas/revistaclio/article/view/267410</dc:identifier>
+	<dc:identifier>10.51359/2525-5649.2026.267410</dc:identifier>
+	<dc:source xml:lang="en-US">CLIO: Historical Research Journal; Vol. 44 (2026): Artigos livres/Dossiê: Golpe e ditadura, sessenta anos depois/Dossiê: História Pública e Cultura Histórica - Historiografias e Usos do Passado (Parte 2)</dc:source>
+	<dc:source xml:lang="es-ES">CLIO: Revista de Investigación Histórica; Vol. 44 (2026): Artigos livres/Dossiê: Golpe e ditadura, sessenta anos depois/Dossiê: História Pública e Cultura Histórica - Historiografias e Usos do Passado (Parte 2)</dc:source>
+	<dc:source xml:lang="pt-BR">CLIO: Revista de Pesquisa Histórica; v. 44 (2026): Artigos livres/Dossiê: Golpe e ditadura, sessenta anos depois/Dossiê: História Pública e Cultura Histórica - Historiografias e Usos do Passado (Parte 2)</dc:source>
+	<dc:source>2525-5649</dc:source>
+	<dc:language>por</dc:language>
+	<dc:relation>https://periodicos.ufpe.br/revistas/revistaclio/article/view/267410/53725</dc:relation>
+	<dc:rights xml:lang="pt-BR">Copyright (c) 2026 Alcione Aparecida da Silva, Marcos Cesar Danhoni Neves</dc:rights>
+	<dc:rights xml:lang="pt-BR">https://creativecommons.org/licenses/by-nc/4.0</dc:rights>
+</oai_dc:dc>
+			</metadata>
+		</record>
+		<record>
+			<header status="deleted">
+				<identifier>oai:oai.periodicos.ufpe.br:article/253606</identifier>
+				<datestamp>2024-01-17T18:19:08Z</datestamp>
+				<setSpec>revistaclio:EXP</setSpec>
+			</header>
+		</record>
+</ListRecords>
+</OAI-PMH>

@@ -22,7 +22,9 @@ data class Value(
 
 data class ReferenceRow(val position: Int, val text: String?, val doi: String?)
 
-class ParsedRecord(val externalId: String, val values: List<Value>, val references: List<ReferenceRow>)
+class ParsedRecord(
+    val externalId: String, val values: List<Value>, val references: List<ReferenceRow>, val isDeleted: Boolean = false,
+)
 
 /** The journal_listing table. */
 class Listings(private val jdbi: Jdbi, private val runId: Long) {
@@ -70,10 +72,17 @@ class Records(private val jdbi: Jdbi) {
         records.forEach { save(db, source, originalId, it) }
     }
 
-    private fun save(db: Handle, source: String, originalId: Long, record: ParsedRecord) {
+    /** [articleId] is given when the source itself says which article it is, and [matchedBy] tells how. */
+    fun save(
+        db: Handle, source: String, originalId: Long, record: ParsedRecord, articleId: Long? = null, matchedBy: String? = null,
+    ) {
         val id = db.createQuery(
-            "insert into source_record (raw_document_id, source, external_id) values (:original, :source, :external) returning id"
+            """
+            insert into source_record (raw_document_id, source, external_id, is_deleted, article_id, matched_by)
+            values (:original, :source, :external, :deleted, :article, :matchedBy) returning id
+            """
         ).bind("original", originalId).bind("source", source).bind("external", record.externalId)
+            .bind("deleted", record.isDeleted).bind("article", articleId).bind("matchedBy", matchedBy)
             .mapTo(Long::class.javaObjectType).one()
         saveValues(db, source, id, record.values)
         saveReferences(db, id, record.references)

@@ -1,9 +1,7 @@
 package ufpe
 
 import org.w3c.dom.Element
-import java.io.ByteArrayInputStream
 import javax.xml.XMLConstants
-import javax.xml.parsers.DocumentBuilderFactory
 
 /**
  * Reads the XML Crossref keeps for one article. The JSON is not enough: it shows only the first abstract,
@@ -85,7 +83,7 @@ object CrossrefRecord {
 
     /** [unknown] receives the path of every element or attribute that has no place in [fields]. */
     fun parse(xml: ByteArray, unknown: (String) -> Unit = {}): ParsedRecord {
-        val query = document(xml).descendant("query") ?: error("Not a Crossref record")
+        val query = parseXml(xml).descendant("query") ?: error("Not a Crossref record")
         val doi = query.children("doi").firstOrNull()?.textContent?.trim() ?: error("Crossref record without a DOI")
         val journal = query.descendant("journal") ?: error("Crossref record $doi does not describe a journal article")
         val reader = Reader(unknown)
@@ -161,16 +159,6 @@ object CrossrefRecord {
         val paragraphs = element.children("p")
         return if (paragraphs.isEmpty()) element.textContent else paragraphs.joinToString("\n") { it.textContent }
     }
-
-    private fun document(xml: ByteArray): Element = DocumentBuilderFactory.newInstance().apply {
-        isNamespaceAware = true
-        setFeature("http://apache.org/xml/features/disallow-doctype-decl", true)
-    }.newDocumentBuilder().parse(ByteArrayInputStream(xml)).documentElement
-
-    private fun Element.children(name: String? = null): List<Element> =
-        (0 until childNodes.length).mapNotNull { childNodes.item(it) as? Element }.filter { name == null || it.localName == name }
-
-    private fun Element.descendant(name: String): Element? = getElementsByTagNameNS("*", name).item(0) as? Element
 
     private fun Element.language(): String? =
         (getAttribute("language").ifEmpty { getAttributeNS(XMLConstants.XML_NS_URI, "lang") }).ifEmpty { null }

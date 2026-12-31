@@ -16,16 +16,20 @@ data class RunSummary(
 class Runs(private val jdbi: Jdbi) {
 
     /** Continues the latest run of the source if it did not finish; otherwise starts a new one. */
-    fun continueOrStart(source: Source, ojsVersion: String? = null): Long = jdbi.inTransaction<Long, Exception> { db ->
+    fun continueOrStart(source: Source): Long = jdbi.inTransaction<Long, Exception> { db ->
         unfinished(db, source) ?: db.createQuery(
-            "insert into run (source, code_version, ojs_version) values (:source, :version, :ojs) returning id"
-        ).bind("source", source.code).bind("version", codeVersion).bind("ojs", ojsVersion)
+            "insert into run (source, code_version) values (:source, :version) returning id"
+        ).bind("source", source.code).bind("version", codeVersion)
             .mapTo(Long::class.javaObjectType).one()
     }
 
     private fun unfinished(db: Handle, source: Source): Long? = db.createQuery(
         "select id from (select * from run where source = :source order by id desc limit 1) r where finished_at is null"
     ).bind("source", source.code).mapTo(Long::class.javaObjectType).findOne().orElse(null)
+
+    fun setOjsVersion(runId: Long, version: String) = jdbi.useHandle<Exception> { db ->
+        db.createUpdate("update run set ojs_version = :version where id = :id").bind("version", version).bind("id", runId).execute()
+    }
 
     /** Refuses while requests are still pending, so a finished run always means everything was tried. */
     fun finish(runId: Long) {

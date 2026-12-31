@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="https://periodicos.ufpe.br/revistas/lib/pkp/xml/oai2.xsl" ?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/
+		http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+	<responseDate>2026-12-31T13:45:15Z</responseDate>
+	<request verb="ListRecords" metadataPrefix="marcxml">https://periodicos.ufpe.br/revistas/revistaclio/oai</request>
+	<ListRecords>
+		<record>
+			<header>
+				<identifier>oai:oai.periodicos.ufpe.br:article/267410</identifier>
+				<datestamp>2026-12-14T19:49:35Z</datestamp>
+				<setSpec>revistaclio:DOS</setSpec>
+			</header>
+			<metadata>
+<record
+	xmlns="http://www.loc.gov/MARC21/slim"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.loc.gov/MARC21/slim https://www.loc.gov/standards/marcxml/schema/MARC21slim.xsd">
+	<leader>     nmb a2200000Iu 4500</leader>
+			<controlfield tag="008">"261214 2026                        eng  "</controlfield>
+				<datafield tag="022" ind1="#" ind2="#">
+			<subfield code="a">2525-5649</subfield>
+		</datafield>
+				<datafield tag="024" ind1="7" ind2="#">
+		<subfield code="a">10.51359/2525-5649.2026.267410</subfield>
+		<subfield code="2">doi</subfield>
+	</datafield>
+	
+	<datafield tag="042" ind1=" " ind2=" ">
+		<subfield code="a">dc</subfield>
+	</datafield>
+	<datafield tag="245" ind1="0" ind2="0">
+		<subfield code="a">Costurando memórias, bordando resistências: arpilleras e a História Pública das resistências femininas no paralelo Chile-Brasil</subfield>
+	</datafield>
+
+				<datafield tag="720" ind1="1" ind2=" ">
+			<subfield code="a">Silva, Alcione Aparecida da</subfield>
+						<subfield code="u">Universidade Estadual de Maringá</subfield>						<subfield code="0">https://orcid.org/0000-0002-8664-5189</subfield>		</datafield>
+			<datafield tag="720" ind1="1" ind2=" ">
+			<subfield code="a">Neves, Marcos Cesar Danhoni</subfield>
+						<subfield code="u">Universidade Estadual de Maringá</subfield>						<subfield code="0">https://orcid.org/0000-0002-3724-5373</subfield>		</datafield>
+			<datafield tag="520" ind1=" " ind2=" ">
+		<subfield code="a">
+Este artigo analisa as arpilleras chilenas como prática têxtil coletiva de resistência feminina durante a ditadura de Pinochet (1973–1990), examinando suas dimensões históricas e políticas e seu impacto transnacional. Com abordagem qualitativa, de caráter bibliográfico, documental e iconográfico, fundamentada na História Pública, o estudo investiga em que medida esse bordado constitui um modo alternativo de produção histórica, capaz de articular memória, resistência e empoderamento feminino para além das narrativas oficiais. A análise demonstra que as arpilleras funcionaram como denúncia política, instrumento de luto e veículo de comunicação, sendo posteriormente ressignificadas em outros contextos de violação de direitos, como o Movimento dos Atingidos por Barragens (MAB) no Brasil. Conclui-se que essas produções operam como documentos históricos insurgentes, revelando como saberes femininos marginalizados podem democratizar o acesso à memória, ampliar os modos de fazer história e empoderar mulheres em situação de vulnerabilidade.
+</subfield>
+	</datafield>
+						<datafield tag="260" ind1=" " ind2=" ">
+		<subfield code="b">Universidade Federal de Pernambuco</subfield>
+	</datafield>
+	<dataField tag="260" ind1=" " ind2=" ">
+		<subfield code="c">2026-11-24 20:42:50</subfield>
+	</dataField>
+
+		
+			<datafield tag="856" ind1=" " ind2=" ">
+			<subfield code="q">application/pdf</subfield>
+		</datafield>
+		<datafield tag="856" ind1="4" ind2="0">
+		<subfield code="u">https://periodicos.ufpe.br/revistas/revistaclio/article/view/267410</subfield>
+	</datafield>
+
+	<datafield tag="786" ind1="0" ind2=" ">
+		<subfield code="n">CLIO: Revista de Pesquisa Histórica; v. 44 (2026): Artigos livres/Dossiê: Golpe e ditadura, sessenta anos depois/Dossiê: História Pública e Cultura Histórica - Historiografias e Usos do Passado (Parte 2)</subfield>
+	</datafield>
+
+	<datafield tag="546" ind1=" " ind2=" ">
+		<subfield code="a">por</subfield>
+	</datafield>
+
+	
+	<datafield tag="540" ind1=" " ind2=" ">
+		<subfield code="a">Copyright (c) 2026 Alcione Aparecida da Silva, Marcos Cesar Danhoni Neves</subfield>
+	</datafield>
+</record>
+			</metadata>
+		</record>
+		<record>
+			<header status="deleted">
+				<identifier>oai:oai.periodicos.ufpe.br:article/253606</identifier>
+				<datestamp>2024-01-17T18:19:08Z</datestamp>
+				<setSpec>revistaclio:EXP</setSpec>
+			</header>
+		</record>
+</ListRecords>
+</OAI-PMH>

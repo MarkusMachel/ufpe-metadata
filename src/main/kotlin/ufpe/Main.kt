@@ -92,6 +92,25 @@ abstract class Collect(private val source: Source) : CliktCommand() {
     }
 }
 
+class Harvest : Collect(Source.OAI) {
+    override fun help(context: Context) = "Harvests every article from UFPE's portal, in MARCXML and Dublin Core. Run it again to continue after a stop."
+
+    // No limit is published. One request every 2 seconds is our choice, to be gentle with the portal.
+    override suspend fun collect(journals: List<Journal>, tools: Tools) = OaiCollector(
+        tools.fetcher(2000.milliseconds), tools.records, Articles(tools.jdbi),
+        ojsVersion = { Runs(tools.jdbi).setOjsVersion(tools.runId, it) }, tools.say,
+    ).collect(journals)
+}
+
+class Match : CliktCommand() {
+    override fun help(context: Context) = "Links the records of Crossref and DOAJ to the harvested articles."
+    override fun run() = withSettings { settings ->
+        val articles = Articles(Database.from(settings).jdbi)
+        articles.match().forEach { (method, count) -> echo("Matched by $method: $count") }
+        articles.unmatched().forEach { (source, count) -> echo("Still without an article: $count from $source") }
+    }
+}
+
 class Crossref : Collect(Source.CROSSREF) {
     override fun help(context: Context) = "Collects what was deposited in Crossref. Run it again to continue after a stop."
     private val prefix by option(help = "Also search by this DOI prefix, such as 10.51359. It brings every journal of the prefix.")
@@ -121,4 +140,4 @@ private fun withSettings(action: (Settings) -> Unit) = try {
     throw PrintMessage(e.message!!, statusCode = 1, printError = true)
 }
 
-fun main(args: Array<String>) = App().subcommands(Migrate(), LoadJournals(), Crossref(), Doaj(), Status()).main(args)
+fun main(args: Array<String>) = App().subcommands(Migrate(), LoadJournals(), Harvest(), Crossref(), Doaj(), Match(), Status()).main(args)
