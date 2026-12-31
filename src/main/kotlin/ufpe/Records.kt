@@ -24,6 +24,21 @@ data class ReferenceRow(val position: Int, val text: String?, val doi: String?)
 
 class ParsedRecord(val externalId: String, val values: List<Value>, val references: List<ReferenceRow>)
 
+/** The journal_listing table. */
+class Listings(private val jdbi: Jdbi, private val runId: Long) {
+    fun save(journalId: Long, source: String, originalId: Long, isListed: Boolean, articles: Int?) = jdbi.useHandle<Exception> { db ->
+        db.createUpdate(
+            """
+            insert into journal_listing (journal_id, run_id, raw_document_id, source, is_listed, article_count)
+            values (:journal, :run, :original, :source, :listed, :articles)
+            on conflict (run_id, journal_id, source) do update set
+                raw_document_id = excluded.raw_document_id, is_listed = excluded.is_listed, article_count = excluded.article_count
+            """
+        ).bind("journal", journalId).bind("run", runId).bind("original", originalId).bind("source", source)
+            .bind("listed", isListed).bind("articles", articles).execute()
+    }
+}
+
 /** The field, source_record, field_value and reference tables. */
 class Records(private val jdbi: Jdbi) {
 
@@ -50,8 +65,12 @@ class Records(private val jdbi: Jdbi) {
             .mapTo(Boolean::class.javaObjectType).one()
     }
 
-    /** Everything or nothing, so an interrupted record is read again from its original. */
-    fun save(source: String, originalId: Long, record: ParsedRecord) = jdbi.useTransaction<Exception> { db ->
+    /** Everything or nothing, so an interrupted original is read again from the start. */
+    fun saveAll(source: String, originalId: Long, records: List<ParsedRecord>) = jdbi.useTransaction<Exception> { db ->
+        records.forEach { save(db, source, originalId, it) }
+    }
+
+    private fun save(db: Handle, source: String, originalId: Long, record: ParsedRecord) {
         val id = db.createQuery(
             "insert into source_record (raw_document_id, source, external_id) values (:original, :source, :external) returning id"
         ).bind("original", originalId).bind("source", source).bind("external", record.externalId)

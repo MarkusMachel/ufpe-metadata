@@ -10,7 +10,9 @@ import com.github.ajalt.clikt.parameters.arguments.default
 import com.github.ajalt.clikt.parameters.options.flag
 import com.github.ajalt.clikt.parameters.options.option
 import com.github.ajalt.clikt.parameters.types.path
+import io.ktor.client.HttpClient
 import kotlinx.coroutines.runBlocking
+import org.jdbi.v3.core.Jdbi
 import java.nio.file.Path
 import kotlin.time.Duration
 import kotlin.time.Duration.Companion.milliseconds
@@ -47,10 +49,20 @@ class LoadJournals : CliktCommand(name = "journals") {
     }
 }
 
-class Crossref : CliktCommand() {
-    override fun help(context: Context) = "Collects what was deposited in Crossref. Run it again to continue after a stop."
-    private val prefix by option(help = "Also search by this DOI prefix, such as 10.51359. It brings every journal of the prefix.")
+/** What every collector shares: continue or start a run, collect, and finish it if nothing failed. */
+abstract class Collect(private val source: Source) : CliktCommand() {
     private val acceptFailures by option(help = "Finish the run even if some requests failed.").flag()
+
+    protected class Tools(
+        val jdbi: Jdbi, val runId: Long, val hasEmail: Boolean, val say: (String) -> Unit,
+        private val client: HttpClient, private val originals: Originals, private val secrets: Secrets,
+    ) {
+        val records = Records(jdbi)
+
+        fun fetcher(interval: Duration) = Fetcher(jdbi, client, originals, RateLimiter(interval), secrets, runId)
+    }
+
+    protected abstract suspend fun collect(journals: List<Journal>, tools: Tools): CollectionResult
 
     override fun run() = withSettings { settings ->
         val jdbi = Database.from(settings).jdbi
@@ -58,33 +70,47 @@ class Crossref : CliktCommand() {
         if (journals.isEmpty()) throw PrintMessage("No journals yet. Run the journals command first.", 1, printError = true)
 
         val email = settings.contactEmail
-        if (email == null) echo("CONTACT_EMAIL is not set, so Crossref allows fewer requests per second.")
+        if (email == null) echo("CONTACT_EMAIL is not set. Some services allow fewer requests without it.")
         val runs = Runs(jdbi)
-        val runId = runs.continueOrStart(Source.CROSSREF)
+        val runId = runs.continueOrStart(source)
         echo("Run $runId")
 
         val result = Fetcher.httpClient(email).use { client ->
-            // Crossref allows 3 lists or 10 articles per second with an email, and 1 or 5 without.
-            fun fetcher(interval: Duration) = Fetcher(
-                jdbi, client, Originals(settings.dataDir), RateLimiter(interval), Secrets(listOfNotNull(email)), runId,
+            val tools = Tools(
+                jdbi, runId, email != null, ::echo, client, Originals(settings.dataDir), Secrets(listOfNotNull(email)),
             )
-            val collector = CrossrefCollector(
-                fetcher(if (email == null) 1100.milliseconds else 400.milliseconds),
-                fetcher(if (email == null) 250.milliseconds else 125.milliseconds),
-                Records(jdbi), ::echo,
-            )
-            runBlocking { collector.collect(journals, prefix) }
+            runBlocking { collect(journals, tools) }
         }
 
         echo("${result.articles} articles, ${result.failures} failures")
         result.unknown.forEach { (path, count) -> echo("Not in the field list: $path ($count times)") }
-        if (result.failures == 0 || acceptFailures) {
-            runs.finish(runId)
-            echo("Run $runId finished")
-        } else {
+        if (result.failures > 0 && !acceptFailures) {
             throw PrintMessage("Run $runId is not finished. Run the same command to try the failures again.", 1, printError = true)
         }
+        runs.finish(runId)
+        echo("Run $runId finished")
     }
+}
+
+class Crossref : Collect(Source.CROSSREF) {
+    override fun help(context: Context) = "Collects what was deposited in Crossref. Run it again to continue after a stop."
+    private val prefix by option(help = "Also search by this DOI prefix, such as 10.51359. It brings every journal of the prefix.")
+
+    // Crossref allows 3 lists or 10 articles per second with an email, and 1 or 5 without.
+    override suspend fun collect(journals: List<Journal>, tools: Tools) = CrossrefCollector(
+        lists = tools.fetcher(if (tools.hasEmail) 400.milliseconds else 1100.milliseconds),
+        articles = tools.fetcher(if (tools.hasEmail) 125.milliseconds else 250.milliseconds),
+        tools.records, tools.say,
+    ).collect(journals, prefix)
+}
+
+class Doaj : Collect(Source.DOAJ) {
+    override fun help(context: Context) = "Collects which journals DOAJ lists, and their articles. Run it again to continue after a stop."
+
+    // DOAJ allows 2 requests per second.
+    override suspend fun collect(journals: List<Journal>, tools: Tools) = DoajCollector(
+        tools.fetcher(550.milliseconds), tools.records, Listings(tools.jdbi, tools.runId), tools.say,
+    ).collect(journals)
 }
 
 private fun withSettings(action: (Settings) -> Unit) = try {
@@ -95,4 +121,4 @@ private fun withSettings(action: (Settings) -> Unit) = try {
     throw PrintMessage(e.message!!, statusCode = 1, printError = true)
 }
 
-fun main(args: Array<String>) = App().subcommands(Migrate(), LoadJournals(), Crossref(), Status()).main(args)
+fun main(args: Array<String>) = App().subcommands(Migrate(), LoadJournals(), Crossref(), Doaj(), Status()).main(args)

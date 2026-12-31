@@ -10,7 +10,7 @@ Needs Docker and Java 21 (`brew install openjdk@21`).
 
 ```sh
 export JAVA_HOME=/opt/homebrew/opt/openjdk@21
-cp .env.example .env        # then fill in CONTACT_EMAIL
+cp .env.example .env        # then fill in CONTACT_EMAIL, which is sent to the APIs
 docker compose up -d --wait
 ./gradlew installDist
 alias ufpe=build/install/ufpe-metadata/bin/ufpe-metadata
@@ -23,7 +23,12 @@ The database listens only on this computer, on port 5433.
 | Command | What it does |
 |---|---|
 | `ufpe migrate` | Creates or updates the tables |
+| `ufpe journals` | Adds or updates the journals listed in `journals.json` |
+| `ufpe crossref` | Collects what was deposited in Crossref, reading the full XML of each article |
+| `ufpe doaj` | Collects which journals DOAJ lists, and their articles |
 | `ufpe status` | Lists every run, with its requests done, pending and failed |
+
+A collection that stops continues when the same command is run again. Once it finishes, the next one starts a new run and keeps the old results.
 
 Tests: `./gradlew test`. They use a temporary database, never the real one.
 
@@ -37,6 +42,17 @@ Tests: `./gradlew test`. They use a temporary database, never the real one.
 | `Runs.kt` | Starts, continues and finishes a collection |
 | `RateLimiter.kt` | Minimum time between requests, one per API |
 | `Secrets.kt` | Removes keys and email before an address or error is saved |
+| `CrossrefCollector.kt`, `DoajCollector.kt` | Which requests to make to each API, and when a list is complete |
+| `CrossrefRecord.kt`, `DoajRecord.kt` | The fields of each source, and how to read them |
+| `Records.kt` | Saves the values found |
 | `Settings.kt` | Reads `.env` |
+
+## What the APIs do not say
+
+- Crossref's JSON shows only the first abstract, even when the journal deposited one per language. The XML has them all.
+- Crossref answers 404 both for an unknown journal and for an expired cursor.
+- DOAJ returns at most 50 articles per page and refuses to go past 1,000 results, so longer lists are read year by year.
+
+## Note
 
 The plan calls one of the tables `fetch`. That is a reserved word in PostgreSQL, so here it is `request`.

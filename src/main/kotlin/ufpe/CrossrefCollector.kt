@@ -19,11 +19,7 @@ class CrossrefCollector(
     private val say: (String) -> Unit,
     private val rows: Int = 200,
 ) {
-    class Result(val articles: Int, val failures: Int, val unknown: Map<String, Int>)
-
-    private class ListIncomplete(message: String) : Exception(message)
-
-    suspend fun collect(journals: List<Journal>, prefix: String? = null): Result {
+    suspend fun collect(journals: List<Journal>, prefix: String? = null): CollectionResult {
         records.saveFields(CrossrefRecord.SOURCE, CrossrefRecord.fields)
         val found = LinkedHashMap<String, Long?>()
         var failures = 0
@@ -47,7 +43,7 @@ class CrossrefCollector(
             if (!article(doi, journalId) { path -> unknown.merge(path, 1, Int::plus) }) failures++
             if ((i + 1) % 100 == 0) say("${i + 1} of ${found.size} articles read")
         }
-        return Result(found.size, failures, unknown)
+        return CollectionResult(found.size, failures, unknown)
     }
 
     /** The DOI of every article in one list. */
@@ -99,7 +95,7 @@ class CrossrefCollector(
         }
         if (records.isSaved(answer.original.id)) return true
         return try {
-            records.save(CrossrefRecord.SOURCE, answer.original.id, CrossrefRecord.parse(answer.original.body, unknown))
+            records.saveAll(CrossrefRecord.SOURCE, answer.original.id, listOf(CrossrefRecord.parse(answer.original.body, unknown)))
             true
         } catch (e: Exception) {
             say("$doi: saved, but could not be read (${e.message})")

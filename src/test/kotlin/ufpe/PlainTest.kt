@@ -8,6 +8,7 @@ import kotlin.test.assertFailsWith
 import kotlin.time.Duration.Companion.milliseconds
 import kotlin.time.Duration.Companion.seconds
 
+@OptIn(kotlinx.coroutines.ExperimentalCoroutinesApi::class)
 class PlainTest {
     @Test
     fun `keys and email leave the address, the rest stays as it was`() {
